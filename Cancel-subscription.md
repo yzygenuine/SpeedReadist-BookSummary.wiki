@@ -1,4 +1,4 @@
-# Cancel subscription through iPhone, iPad or iPod touch
+## # Cancel subscription through iPhone, iPad or iPod touch
 1. Open the "Settings" app, find and click your Apple ID (usually at the top).
 2. In the pop-up menu, select the "Subscription" option.
 3. You will see a list of all currently subscribed services, find the service you want to cancel and click it.
