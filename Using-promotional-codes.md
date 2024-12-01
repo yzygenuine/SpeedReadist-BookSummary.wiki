@@ -15,10 +15,13 @@ Make sure you are logged in with your Apple ID. If you are not logged in, you ca
 
 ## 4. Go to the "Redeem" page
 * iPhone/iPad: Click the personal account icon on the App Store homepage (usually in the upper right corner of the screen), and then find the "Redeem Code" option on the account page.
-  <img width="238" alt="image" src="https://github.com/user-attachments/assets/a0c3cb75-9560-4ee1-9451-27a754ef5555">
+
+<img width="238" alt="image" src="https://github.com/user-attachments/assets/a0c3cb75-9560-4ee1-9451-27a754ef5555">
+
 * Mac: Open the App Store on your Mac, click the account icon in the lower left corner of the screen, and then click the "Redeem" button.
 ## 5. Enter the promotional code
 On the "Redeem" page, you can see an input box asking you to enter a redemption code or promotional code. Enter the promotional code you received and click the "Redeem" button.
+
 <img width="219" alt="image" src="https://github.com/user-attachments/assets/452588e5-7d91-465f-b7e0-f6f52434bd76">
 
 
